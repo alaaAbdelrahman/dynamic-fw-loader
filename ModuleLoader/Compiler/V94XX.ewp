@@ -3010,9 +3010,6 @@
     <group>
         <name>Inc</name>
         <file>
-            <name>$PROJ_DIR$\..\Source_Code\export_table.h</name>
-        </file>
-        <file>
             <name>$PROJ_DIR$\..\Source_Code\Inc\keypad.h</name>
         </file>
         <file>

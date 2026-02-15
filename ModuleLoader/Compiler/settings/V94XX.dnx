@@ -1,20 +1,20 @@
 <?xml version="1.0"?>
 <settings>
     <Jet>
-        <OnlineReset>Software</OnlineReset>
-        <JetConnSerialNo>00007</JetConnSerialNo>
-        <JetConnFoundProbes />
-        <PrevWtdReset>System</PrevWtdReset>
         <DisableInterrupts>0</DisableInterrupts>
         <LeaveRunning>0</LeaveRunning>
         <MultiCoreRunAll>0</MultiCoreRunAll>
+        <OnlineReset>Software</OnlineReset>
+        <JetConnSerialNo>44345</JetConnSerialNo>
+        <JetConnFoundProbes />
+        <PrevWtdReset>System</PrevWtdReset>
     </Jet>
     <PlDriver>
-        <FirstRun>0</FirstRun>
         <MemConfigValue>C:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\arm\CONFIG\debugger\VANGO\V94XX.ddf</MemConfigValue>
+        <FirstRun>0</FirstRun>
     </PlDriver>
     <DebugChecksum>
-        <Checksum>524369872</Checksum>
+        <Checksum>2329287873</Checksum>
     </DebugChecksum>
     <Exceptions>
         <StopOnUncaught>_ 0</StopOnUncaught>
@@ -53,27 +53,24 @@
     <Disassembly>
         <MixedMode>1</MixedMode>
     </Disassembly>
-    <LogFile>
-        <LoggingEnabled>_ 0</LoggingEnabled>
-        <LogFile>_ ""</LogFile>
-        <Category>_ 0</Category>
-    </LogFile>
-    <TermIOLog>
-        <LoggingEnabled>_ 0</LoggingEnabled>
-        <LogFile>_ ""</LogFile>
-    </TermIOLog>
     <struct_types>
         <Fmt0>module_header_t-code_size	3	0</Fmt0>
-        <Fmt1>module_header_t-crc16	4	0</Fmt1>
-        <Fmt2>module_header_t-magic	3	0</Fmt2>
+        <Fmt1>module_header_t-crc16	3	0</Fmt1>
+        <Fmt2>module_header_t-func_count	3	0</Fmt2>
+        <Fmt3>module_header_t-magic	4	0</Fmt3>
+        <Fmt4>module_header_t-module_id	3	0</Fmt4>
     </struct_types>
     <array_types>
         <Fmt0>uint8_t[9]	3	0</Fmt0>
     </array_types>
     <watch_formats>
         <Fmt0>{W}1:SectorAddr	4	0</Fmt0>
-        <Fmt1>{W}42:page_count	3	0</Fmt1>
-        <Fmt2>{W}42:salah	3	0</Fmt2>
+        <Fmt1>{W}1:addr	4	0</Fmt1>
+        <Fmt2>{W}1:crc	3	0</Fmt2>
+        <Fmt3>{W}1:g_func_entries[i].addr	4	0</Fmt3>
+        <Fmt4>{W}2:addr	4	0</Fmt4>
+        <Fmt5>{W}42:page_count	3	0</Fmt5>
+        <Fmt6>{W}42:salah	3	0</Fmt6>
     </watch_formats>
     <Trace1>
         <Enabled>0</Enabled>
@@ -148,39 +145,56 @@
         <Bp36>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Communication\PLC\app\src\r_demo_bootstrap.c}.337.21" 0 0 1 "" 0 "" 0</Bp36>
         <Bp37>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Communication\PLC\app\src\r_demo_app.c}.1235.9" 0 0 1 "" 0 "" 0</Bp37>
         <Bp38>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Communication\PLC\app\src\r_demo_api.c}.1212.9" 0 0 1 "" 0 "" 0</Bp38>
-        <Bp39>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp39>
-        <Bp40>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp40>
-        <Bp41>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp41>
-        <Bp42>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp42>
-        <Bp43>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp43>
-        <Bp44>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp44>
-        <Bp45>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp45>
-        <Bp46>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp46>
-        <Bp47>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp47>
+        <Bp39>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp39>
+        <Bp40>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp40>
+        <Bp41>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp41>
+        <Bp42>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp42>
+        <Bp43>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp43>
+        <Bp44>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp44>
+        <Bp45>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp45>
+        <Bp46>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp46>
+        <Bp47>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp47>
         <Bp48>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\File_System\EEPROM\EEPROM.c}.153.5" 0 0 1 "" 0 "" 0</Bp48>
         <Bp49>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\config.h}.14.1" 0 0 1 "" 0 "" 0</Bp49>
-        <Bp50>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp50>
-        <Bp51>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp51>
-        <Bp52>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp52>
-        <Bp53>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp53>
-        <Bp54>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp54>
-        <Bp55>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp55>
-        <Bp56>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp56>
-        <Bp57>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp57>
-        <Bp58>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp58>
+        <Bp50>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp50>
+        <Bp51>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp51>
+        <Bp52>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp52>
+        <Bp53>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp53>
+        <Bp54>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp54>
+        <Bp55>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp55>
+        <Bp56>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp56>
+        <Bp57>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp57>
+        <Bp58>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp58>
         <Bp59>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\File_System\App\file_sys.c}.857.8" 0 0 1 "" 0 "" 0</Bp59>
-        <Bp60>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp60>
-        <Bp61>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.141.1" 0 0 1 "" 0 "" 0</Bp61>
+        <Bp60>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp60>
+        <Bp61>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp61>
         <Bp62>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\loader.c}.334.1" 0 0 1 "" 0 "" 0</Bp62>
         <Bp63>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\loader.c}.334.1" 0 0 1 "" 0 "" 0</Bp63>
-        <Bp64>_ 1 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.284.1" 0 0 1 "" 0 "" 0</Bp64>
-        <Bp65>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.284.1" 0 0 1 "" 0 "" 0</Bp65>
-        <Bp66>_ 1 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.132.1" 0 0 1 "" 0 "" 0</Bp66>
-        <Bp67>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.284.1" 0 0 1 "" 0 "" 0</Bp67>
-        <Bp68>_ 1 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.284.1" 0 0 1 "" 0 "" 0</Bp68>
-        <Bp69>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.284.1" 0 0 1 "" 0 "" 0</Bp69>
-        <Count>70</Count>
+        <Bp64>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.347.1" 0 0 1 "" 0 "" 0</Bp64>
+        <Bp65>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.347.1" 0 0 1 "" 0 "" 0</Bp65>
+        <Bp66>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp66>
+        <Bp67>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.347.1" 0 0 1 "" 0 "" 0</Bp67>
+        <Bp68>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.347.1" 0 0 1 "" 0 "" 0</Bp68>
+        <Bp69>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.347.1" 0 0 1 "" 0 "" 0</Bp69>
+        <Bp70>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp70>
+        <Bp71>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\Main.c}.0.1" 0 0 1 "" 0 "" 0</Bp71>
+        <Bp72>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\File_System\App\file_sys.c}.377.3" 0 0 1 "" 0 "" 0</Bp72>
+        <Bp73>_ 1 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.117.13" 0 0 1 "" 0 "" 0</Bp73>
+        <Bp74>_ 1 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.266.14" 0 0 1 "" 0 "" 0</Bp74>
+        <Bp75>_ 1 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.266.14" 0 0 1 "" 0 "" 0</Bp75>
+        <Bp76>_ 1 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.278.14" 0 0 1 "" 0 "" 0</Bp76>
+        <Bp77>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Source_Code\Main\loader.c}.298.5" 0 0 1 "" 0 "" 0</Bp77>
+        <Count>78</Count>
     </Breakpoints2>
+    <LogFile>
+        <LoggingEnabled>_ 0</LoggingEnabled>
+        <LogFile>_ ""</LogFile>
+        <Category>_ 0</Category>
+    </LogFile>
+    <TermIOLog>
+        <LoggingEnabled>_ 0</LoggingEnabled>
+        <LogFile>_ ""</LogFile>
+    </TermIOLog>
     <Aliases>
         <A0>_ "D:\Sweedy Internship\On-Job Trainning\Tools\IR Studio\IR\arm\inc\c\DLib_Product_string.h" ""</A0>
         <Count>1</Count>
