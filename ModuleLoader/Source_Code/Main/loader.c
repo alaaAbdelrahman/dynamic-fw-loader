@@ -260,10 +260,10 @@ loader_status_t loader_load_module(module_id_t id)
 
    /* ---------- Read function table safely ---------- */
 
-//uint32_t table_addr =
-//    base + sizeof(module_header_t) + header.code_size;
+uint32_t table_addr =
+    base + sizeof(module_header_t) + header.code_size;
     
-    uint32_t table_addr =60;
+   // uint32_t table_addr =60;
     
 
 uint8_t table_buf[MAX_FUNCTIONS * 4];
