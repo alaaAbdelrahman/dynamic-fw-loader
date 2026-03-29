@@ -1,0 +1,143 @@
+<?xml version="1.0"?>
+<settings>
+    <Stack>
+        <FillEnabled>1</FillEnabled>
+        <OverflowWarningsEnabled>1</OverflowWarningsEnabled>
+        <WarningThreshold>90</WarningThreshold>
+        <SpWarningsEnabled>1</SpWarningsEnabled>
+        <WarnLogOnly>1</WarnLogOnly>
+        <UseTrigger>1</UseTrigger>
+        <TriggerName>main</TriggerName>
+        <LimitSize>0</LimitSize>
+        <ByteLimit>50</ByteLimit>
+    </Stack>
+    <PlDriver>
+        <FirstRun>0</FirstRun>
+        <MemConfigValue>C:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\arm\config\debugger\VANGO\V85XX.ddf</MemConfigValue>
+    </PlDriver>
+    <Jet>
+        <JetConnSerialNo>00007</JetConnSerialNo>
+        <JetConnFoundProbes />
+        <PrevWtdReset>System</PrevWtdReset>
+        <OnlineReset>Software</OnlineReset>
+        <DisableInterrupts>0</DisableInterrupts>
+        <LeaveRunning>0</LeaveRunning>
+        <MultiCoreRunAll>0</MultiCoreRunAll>
+    </Jet>
+    <ArmDriver>
+        <EnableCache>1</EnableCache>
+    </ArmDriver>
+    <DebugChecksum>
+        <Checksum>4134608449</Checksum>
+    </DebugChecksum>
+    <Exceptions>
+        <StopOnUncaught>_ 0</StopOnUncaught>
+        <StopOnThrow>_ 0</StopOnThrow>
+    </Exceptions>
+    <CallStack>
+        <ShowArgs>0</ShowArgs>
+    </CallStack>
+    <SWOManager>
+        <SamplingDivider>8192</SamplingDivider>
+        <OverrideClock>0</OverrideClock>
+        <CpuClock>284431776</CpuClock>
+        <SwoClock>284430784</SwoClock>
+        <DataLogMode>0</DataLogMode>
+        <ItmPortsEnabled>63</ItmPortsEnabled>
+        <ItmTermIOPorts>1</ItmTermIOPorts>
+        <ItmLogPorts>0</ItmLogPorts>
+        <ItmLogFile>$PROJ_DIR$\ITM.log</ItmLogFile>
+        <PowerForcePC>1</PowerForcePC>
+        <PowerConnectPC>1</PowerConnectPC>
+    </SWOManager>
+    <Disassembly>
+        <MixedMode>1</MixedMode>
+    </Disassembly>
+    <Registers>
+        <regBase0>IOB_DAT 2</regBase0>
+    </Registers>
+    <array_types>
+        <Fmt0>uint8_t[5]	4	0</Fmt0>
+    </array_types>
+    <watch_formats>
+        <Fmt0>{W}1:*( uint32_t*)(0x2000)	4	0</Fmt0>
+        <Fmt1>{W}1:*( uint32_t*)(0x3000)	4	0</Fmt1>
+        <Fmt2>{W}42:Program_indication	4	0</Fmt2>
+    </watch_formats>
+    <Trace1>
+        <Enabled>0</Enabled>
+        <ShowSource>1</ShowSource>
+    </Trace1>
+    <ETMTraceWindow>
+        <PortWidth>4</PortWidth>
+        <PortMode>0</PortMode>
+        <CaptureDataValues>0</CaptureDataValues>
+        <CaptureDataAddresses>0</CaptureDataAddresses>
+        <CaptureDataRange>0</CaptureDataRange>
+        <DataFirst>0</DataFirst>
+        <DataLast>4294967295</DataLast>
+        <StopWhen>0</StopWhen>
+        <StallCPU>0</StallCPU>
+        <NoPCCapture>0</NoPCCapture>
+    </ETMTraceWindow>
+    <Trace2>
+        <Enabled>0</Enabled>
+        <ShowSource>0</ShowSource>
+    </Trace2>
+    <SWOTraceWindow>
+        <ForcedPcSampling>0</ForcedPcSampling>
+        <ForcedInterruptLogs>0</ForcedInterruptLogs>
+        <ForcedItmLogs>0</ForcedItmLogs>
+        <EventCPI>0</EventCPI>
+        <EventEXC>0</EventEXC>
+        <EventFOLD>0</EventFOLD>
+        <EventLSU>0</EventLSU>
+        <EventSLEEP>0</EventSLEEP>
+    </SWOTraceWindow>
+    <LogFile>
+        <LoggingEnabled>_ 0</LoggingEnabled>
+        <LogFile>_ ""</LogFile>
+        <Category>_ 0</Category>
+    </LogFile>
+    <TermIOLog>
+        <LoggingEnabled>_ 0</LoggingEnabled>
+        <LogFile>_ ""</LogFile>
+    </TermIOLog>
+    <DisassembleMode>
+        <mode>0</mode>
+    </DisassembleMode>
+    <Breakpoints2>
+        <Bp0>_ 0 "EMUL_CODE" "{D:\S__CODE__}.83.1" 0 0 1 "" 0 "" 0</Bp0>
+        <Bp1>_ 0 "EMUL_CODE" "{D:\S__CODE__}.240.3" 0 0 1 "" 0 "" 0</Bp1>
+        <Bp2>_ 0 "EMUL_CODE" "{D:\S__CODE__}.83.2" 0 0 1 "" 0 "" 0</Bp2>
+        <Bp3>_ 0 "EMUL_CODE" "{D:\S__CODE__}.34.2" 0 0 1 "" 0 "" 0</Bp3>
+        <Bp4>_ 0 "EMUL_CODE" "{D:\S__CODE__}.207.3" 0 0 1 "" 0 "" 0</Bp4>
+        <Bp5>_ 0 "EMUL_CODE" "{D:\S__CODE__}.474.3" 0 0 1 "" 0 "" 0</Bp5>
+        <Bp6>_ 0 "EMUL_CODE" "{D:\S__CODE__}.252.3" 0 0 1 "" 0 "" 0</Bp6>
+        <Bp7>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Src\main.c}.0.1" 0 0 1 "" 0 "" 0</Bp7>
+        <Bp8>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Src\Flash_app.c}.385.5" 0 0 1 "" 0 "" 0</Bp8>
+        <Bp9>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Src\main.c}.0.1" 0 0 1 "" 0 "" 0</Bp9>
+        <Bp10>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Src\main.c}.0.1" 0 0 1 "" 0 "" 0</Bp10>
+        <Bp11>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Src\main.c}.0.1" 0 0 1 "" 0 "" 0</Bp11>
+        <Bp12>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Src\main.c}.193.1" 0 0 1 "" 0 "" 0</Bp12>
+        <Bp13>_ 0 "EMUL_CODE" "{$PROJ_DIR$\..\Src\main.c}.196.1" 0 0 1 "" 0 "" 0</Bp13>
+        <Count>14</Count>
+    </Breakpoints2>
+    <Aliases>
+        <A0>_ "D:\ANSI_Projects\FW\Vango_project_v\Bootloader_IAP\EWARM\startup_target.s" ""</A0>
+        <A1>_ "D:\ANSI_Projects\FW\Vango_project_v\Bootloader_IAP\Libraries\V94XX\src\V94XX_CLK.c" ""</A1>
+        <A2>_ "D:\ANSI_Projects\FW\Vango_project_v\Bootloader_IAP\Src\main.c" ""</A2>
+        <A3>_ "D:\ANSI_Projects\FW\vango_project_lastversion\Bootloader_IAP\EWARM\startup_target.s" ""</A3>
+        <A4>_ "D:\ANSI_Projects\FW\vango_project_lastversion\Bootloader_IAP\Libraries\CMSIS\device\lib_cortex.c" ""</A4>
+        <A5>_ "D:\ANSI_Projects\FW\vango_project_lastversion\Bootloader_IAP\Libraries\V85XX\src\lib_pmu.c" ""</A5>
+        <A6>_ "D:\ANSI_Projects\FW\vango_project_lastversion\Bootloader_IAP\Libraries\V85XX\src\lib_rtc.c" ""</A6>
+        <A7>_ "D:\ANSI_Projects\FW\vango_project_lastversion\Bootloader_IAP\Src\main.c" ""</A7>
+        <A8>_ "D:\HDLC\HDLC_CODE\Bootloader_IAP\EWARM\startup_V94XX.s" ""</A8>
+        <A9>_ "D:\HDLC\HDLC_CODE\Bootloader_IAP\EWARM\startup_target.s" ""</A9>
+        <A10>_ "D:\HDLC\HDLC_CODE\Bootloader_IAP\Libraries\CMSIS\device\lib_cortex.c" ""</A10>
+        <A11>_ "D:\HDLC\HDLC_CODE\Bootloader_IAP\Libraries\V94XX\src\V94XX_RTC.c" ""</A11>
+        <A12>_ "D:\reda_Things\SVN\Vango\habl\Bootloader_IAP\EWARM\startup_target.s" ""</A12>
+        <Count>13</Count>
+        <SuppressDialog>0</SuppressDialog>
+    </Aliases>
+</settings>

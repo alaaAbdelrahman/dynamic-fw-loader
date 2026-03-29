@@ -1,0 +1,394 @@
+###############################################################################
+#
+# IAR ELF Linker V8.22.1.15669/W32 for ARM                25/Aug/2025  14:17:37
+# Copyright 2007-2018 IAR Systems AB.
+#
+#    Output file  =  
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Exe\template.out
+#    Map file     =  
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\List\template.map
+#    Command line =  
+#        -f C:\Users\HASSAN~1.HAF\AppData\Local\Temp\EWC6F4.tmp
+#        (D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\common.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\Flash.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\Flash_app.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\gpio_drv.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\i2c_drv.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\lib_clk.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\lib_cortex.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\lib_flash.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\lib_gpio.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\lib_i2c.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\lib_pmu.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\lib_rtc.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\lib_spi.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\main.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\soft_spi_drv.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\soft_spi_intf.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\startup_target.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\System_V94XX.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\target_isr.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\V94XX_CLK.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\V94XX_FLASH.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\V94XX_GPIO.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\V94XX_I2C.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\V94XX_ISR.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\V94XX_PMU.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\V94XX_RTC.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\V94XX_SPI.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\v_stdio.o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj\ymodem.o
+#        --redirect _Printf=_PrintfFull --redirect _Scanf=_ScanfFull -o
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Exe\template.out
+#        --map
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\List\template.map
+#        --config
+#        D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\target_flash.icf
+#        --semihosting --entry __iar_program_start --vfe --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at 0x00000000 { ro section .intvec };
+"A1":  place at 0x000000c0 { ro section .Reset_Handler_text };
+"P1":  place in [from 0x00000000 to 0x00001fff] { ro };
+define block CSTACK with size = 1K, alignment = 8 { };
+define block HEAP with size = 512, alignment = 8 { };
+"P2":  place in [from 0x20000100 to 0x200007ff] {
+          rw, block CSTACK, block HEAP };
+
+  Section              Kind        Address    Size  Object
+  -------              ----        -------    ----  ------
+"A0":                                         0xc0
+  .intvec              ro code  0x00000000    0xc0  startup_target.o [1]
+                              - 0x000000c0    0xc0
+
+"A1":                                        0x260
+  .Reset_Handler_text  ro code  0x000000c0    0x10  startup_target.o [1]
+  .Reset_Handler_text  ro code  0x000000d0   0x250  startup_target.o [1]
+                              - 0x00000320   0x260
+
+"P1", part 1 of 2:                           0x308
+  .text                ro code  0x00000320    0x5c  ABImemset.o [4]
+  .text                ro code  0x0000037c    0x5c  ABImemcpy.o [4]
+  template.out         ro code  0x000003d8    0x38  V94XX_FLASH.o [1]
+  template.out         ro code  0x00000410    0xb4  gpio_drv.o [1]
+  template.out         ro code  0x000004c4   0x114  soft_spi_drv.o [1]
+  template.out         ro code  0x000005d8    0x50  v_stdio.o [1]
+                              - 0x00000628   0x308
+
+Absolute sections:                             0x6
+  .rodata              const    0x000007f9     0x6  main.o [1]
+                              - 0x000007ff     0x6
+
+"P1", part 2 of 2:                          0x14e0
+  template.out         ro code  0x00000800   0x6e4  Flash_app.o [1]
+  template.out         ro code  0x00000ee4   0x564  Flash.o [1]
+  template.out         ro code  0x00001448    0xb4  V94XX_GPIO.o [1]
+  template.out         ro code  0x000014fc    0xb8  V94XX_SPI.o [1]
+  template.out         ro code  0x000015b4   0x1d4  V94XX_ISR.o [1]
+  template.out         ro code  0x00001788    0xd0  V94XX_RTC.o [1]
+  template.out         ro code  0x00001858    0x14  V94XX_PMU.o [1]
+  template.out         ro code  0x0000186c    0x20  lib_cortex.o [1]
+  template.out         ro code  0x0000188c   0x1c6  V94XX_CLK.o [1]
+  .text                ro code  0x00001a52     0x2  startup_target.o [1]
+  template.out         ro code  0x00001a54    0x1c  V94XX_I2C.o [1]
+  .text                ro code  0x00001a70    0x3c  zero_init3.o [4]
+  .text                ro code  0x00001aac    0x28  data_init.o [4]
+  .iar.init_table      const    0x00001ad4    0x10  - Linker created -
+  .text                ro code  0x00001ae4    0x1e  cmain.o [4]
+  .text                ro code  0x00001b02     0x4  low_level_init.o [3]
+  .text                ro code  0x00001b06     0x8  exit.o [3]
+  .text                ro code  0x00001b0e     0x2  startup_target.o [1]
+  .text                ro code  0x00001b10     0xa  cexit.o [4]
+  .text                ro code  0x00001b1a     0x2  startup_target.o [1]
+  .text                ro code  0x00001b1c    0x14  exit.o [5]
+  .text                ro code  0x00001b30     0xc  cstartup_M.o [4]
+  .text                ro code  0x00001b3c     0x2  startup_target.o [1]
+  .text                ro code  0x00001b3e     0x2  startup_target.o [1]
+  .rodata              const    0x00001b40     0x0  zero_init3.o [4]
+  template.out         ro code  0x00001b40   0x1a0  main.o [1]
+                              - 0x00001ce0  0x14e0
+
+"P2", part 1 of 2:                           0x28c
+  .bss                 zero     0x20000100   0x104  Flash.o [1]
+  .bss                 zero     0x20000204   0x104  Flash_app.o [1]
+  .bss                 zero     0x20000308    0x60  Flash_app.o [1]
+  .bss                 zero     0x20000368     0xc  Flash.o [1]
+  .bss                 zero     0x20000374     0x4  common.o [1]
+  .bss                 zero     0x20000378     0x4  common.o [1]
+  .bss                 zero     0x2000037c     0x4  main.o [1]
+  .bss                 zero     0x20000380     0x4  V94XX_CLK.o [1]
+  .bss                 zero     0x20000384     0x4  V94XX_ISR.o [1]
+  .bss                 zero     0x20000388     0x1  Flash_app.o [1]
+                              - 0x20000389   0x289
+
+"P2", part 2 of 2:                           0x400
+  CSTACK                        0x20000390   0x400  <Block>
+    CSTACK             uninit   0x20000390   0x400  <Block tail>
+                              - 0x20000790   0x400
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address     Size
+          -------     ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x289:
+          0x20000100  0x289
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module            ro code  ro data  rw data  ro data
+                                                  (abs)
+    ------            -------  -------  -------  -------
+D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj: [1]
+    Flash.o             1 380               272
+    Flash_app.o         1 764               357
+    V94XX_CLK.o           454                 4
+    V94XX_FLASH.o          56
+    V94XX_GPIO.o          180
+    V94XX_I2C.o            28
+    V94XX_ISR.o           468                 4
+    V94XX_PMU.o            20
+    V94XX_RTC.o           208
+    V94XX_SPI.o           184
+    common.o                                  8
+    gpio_drv.o            180
+    lib_cortex.o           32
+    main.o                416                 4        6
+    soft_spi_drv.o        276
+    startup_target.o      810
+    v_stdio.o              80
+    ----------------------------------------------------
+    Total:              6 536               649        6
+
+command line: [2]
+    ----------------------------------------------------
+    Total:
+
+dl6M_tlf.a: [3]
+    exit.o                  8
+    low_level_init.o        4
+    ----------------------------------------------------
+    Total:                 12
+
+rt6M_tl.a: [4]
+    ABImemcpy.o            92
+    ABImemset.o            92
+    cexit.o                10
+    cmain.o                30
+    cstartup_M.o           12
+    data_init.o            40
+    zero_init3.o           60
+    ----------------------------------------------------
+    Total:                336
+
+shb_l.a: [5]
+    exit.o                 20
+    ----------------------------------------------------
+    Total:                 20
+
+    Linker created                  16    1 024
+--------------------------------------------------------
+    Grand Total:        6 904       16    1 673        6
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                      Address   Size  Type      Object
+-----                      -------   ----  ----      ------
+.iar.init_table$$Base   0x00001ad4          --   Gb  - Linker created -
+.iar.init_table$$Limit  0x00001ae4          --   Gb  - Linker created -
+?main                   0x00001ae5         Code  Gb  cmain.o [4]
+ANA_IRQHandler          0x00001733   0x14  Code  Gb  V94XX_ISR.o [1]
+Address_Increment_byPage
+                        0x0000110d   0x26  Code  Lc  Flash.o [1]
+BS_check_all_with_Value
+                        0x000008b1   0x28  Code  Gb  Flash_app.o [1]
+BS_check_all_zeros      0x00000813   0x26  Code  Gb  Flash_app.o [1]
+Boot_FirmWare_Ver       0x000007f9    0x6  Data  Gb  main.o [1]
+CLK_ClockConfig         0x0000188d  0x17a  Code  Gb  V94XX_CLK.o [1]
+CORTEX_NVIC_EnableIRQ   0x00001885    0x8  Code  Gb  lib_cortex.o [1]
+CSTACK$$Base            0x20000390          --   Gb  - Linker created -
+CSTACK$$Limit           0x20000790          --   Gb  - Linker created -
+DMA_IRQHandler          0x0000171d   0x14  Code  Gb  V94XX_ISR.o [1]
+Delay_ms                0x0000060d   0x16  Code  Gb  v_stdio.o [1]
+Delay_us                0x000005d9   0x34  Code  Gb  v_stdio.o [1]
+FLASH_Avaliable         0x00000f91   0x22  Code  Gb  Flash.o [1]
+FLASH_Enable_Write      0x00000fb3   0x68  Code  Gb  Flash.o [1]
+FLASH_Form_Instruction  0x00000ee5   0x32  Code  Gb  Flash.o [1]
+FLASH_Handle_ReadWriteOperantion
+                        0x00001133   0x66  Code  Gb  Flash.o [1]
+FLASH_IRQHandler        0x00001731    0x2  Code  Gb  V94XX_ISR.o [1]
+FLASH_ProgramWord       0x000003d9   0x34  Code  Gb  V94XX_FLASH.o [1]
+FLASH_Read_Status_Register
+                        0x00000f17   0x7a  Code  Gb  Flash.o [1]
+FLASH_Write_Status_Register
+                        0x0000101b   0x68  Code  Gb  Flash.o [1]
+FLASH_gEraseSector_ByIndex
+                        0x00001389   0x3a  Code  Gb  Flash.o [1]
+FLASH_gInit             0x00001083   0x10  Code  Gb  Flash.o [1]
+FLASH_gRead             0x0000131d    0xa  Code  Gb  Flash.o [1]
+FLASH_gReadPage         0x00001201   0x76  Code  Gb  Flash.o [1]
+FLASH_gRead_ByIndex     0x00001327   0x62  Code  Gb  Flash.o [1]
+FLASH_gSectorErase      0x000013c3   0x78  Code  Gb  Flash.o [1]
+FLASH_gWrite            0x00001199    0xa  Code  Gb  Flash.o [1]
+FLASH_gWritePage        0x00001093   0x72  Code  Gb  Flash.o [1]
+FLASH_gWrite_ByIndex    0x000011a3   0x5e  Code  Gb  Flash.o [1]
+FlASH_SelectOperation   0x00001277   0xa0  Code  Gb  Flash.o [1]
+FlASH_SelectOperation::datainformation
+                        0x20000368    0xc  Data  Lc  Flash.o [1]
+Flash_Image_Info_arr    0x20000308   0x60  Data  Gb  Flash_app.o [1]
+Flash_app_Erase_Image   0x000009e9   0x22  Code  Gb  Flash_app.o [1]
+Flash_app_From_External_TO_Internal
+                        0x00000a4d  0x236  Code  Gb  Flash_app.o [1]
+Flash_app_From_Internal_TO_External
+                        0x00000c87   0x94  Code  Gb  Flash_app.o [1]
+Flash_app_Get_Image_Info
+                        0x000008fb   0x38  Code  Gb  Flash_app.o [1]
+Flash_app_Save_Bytes_To_Image
+                        0x00000945   0xa4  Code  Gb  Flash_app.o [1]
+Flash_app_Set_Flag_to_load_Prv
+                        0x00000a19   0x34  Code  Gb  Flash_app.o [1]
+Flash_app_init          0x000008d9   0x22  Code  Gb  Flash_app.o [1]
+Flash_app_task          0x00000e29   0xac  Code  Gb  Flash_app.o [1]
+GPIOA_Init              0x00001497   0x40  Code  Gb  V94XX_GPIO.o [1]
+GPIOA_ResetBits         0x000014ef    0x8  Code  Gb  V94XX_GPIO.o [1]
+GPIOA_SetBits           0x000014df    0x8  Code  Gb  V94XX_GPIO.o [1]
+GPIOBToF_Init           0x00001449   0x4e  Code  Gb  V94XX_GPIO.o [1]
+GPIOBToF_ResetBits      0x000014e7    0x8  Code  Gb  V94XX_GPIO.o [1]
+GPIOBToF_SetBits        0x000014d7    0x8  Code  Gb  V94XX_GPIO.o [1]
+HardFault_Handler       0x000015c9    0x8  Code  Gb  V94XX_ISR.o [1]
+I2C_Cmd                 0x00001a55   0x18  Code  Gb  V94XX_I2C.o [1]
+I2C_IRQHandler          0x0000165d    0x2  Code  Gb  V94XX_ISR.o [1]
+Images_Sector_Start_arr
+                        0x00000a0c    0xc  Data  Gb  Flash_app.o [1]
+Info_Image_Page_Index_arr
+                        0x00000edc    0x8  Data  Gb  Flash_app.o [1]
+JumpAddress             0x20000378    0x4  Data  Gb  common.o [1]
+JumpToApp               0x00001b53   0x38  Code  Gb  main.o [1]
+Jump_To_Application     0x20000374    0x4  Data  Gb  common.o [1]
+NMI_Handler             0x000015c7    0x2  Code  Gb  V94XX_ISR.o [1]
+PMU_GetPowerStatus      0x00001859   0x10  Code  Gb  V94XX_PMU.o [1]
+PMU_IRQHandler          0x000015e9   0x16  Code  Gb  V94XX_ISR.o [1]
+PWM0_IRQHandler         0x00001715    0x2  Code  Gb  V94XX_ISR.o [1]
+PWM1_IRQHandler         0x00001717    0x2  Code  Gb  V94XX_ISR.o [1]
+PWM2_IRQHandler         0x00001719    0x2  Code  Gb  V94XX_ISR.o [1]
+PWM3_IRQHandler         0x0000171b    0x2  Code  Gb  V94XX_ISR.o [1]
+PendSV_Handler          0x000015d3    0x2  Code  Gb  V94XX_ISR.o [1]
+RTC_ClearINTStatus      0x000017df    0x6  Code  Gb  V94XX_RTC.o [1]
+RTC_GetINTStatus        0x000017cf   0x10  Code  Gb  V94XX_RTC.o [1]
+RTC_INTConfig           0x000017b3   0x1c  Code  Gb  V94XX_RTC.o [1]
+RTC_IRQHandler          0x000015ff   0x5a  Code  Gb  V94XX_ISR.o [1]
+RTC_PrescalerConfig     0x000017e5   0x26  Code  Gb  V94XX_RTC.o [1]
+RTC_WaitForSynchro      0x0000179f   0x14  Code  Gb  V94XX_RTC.o [1]
+RTC_WriteProtection     0x00001789   0x16  Code  Gb  V94XX_RTC.o [1]
+RTC_init                0x0000180b   0x28  Code  Gb  V94XX_RTC.o [1]
+Region$$Table$$Base     0x00001ad4          --   Gb  - Linker created -
+Region$$Table$$Limit    0x00001ae4          --   Gb  - Linker created -
+SPI1_rx_frame           0x0000055b   0x72  Code  Gb  soft_spi_drv.o [1]
+SPI_Cmd                 0x00001551   0x18  Code  Gb  V94XX_SPI.o [1]
+SPI_DeviceInit          0x000014fd   0x32  Code  Gb  V94XX_SPI.o [1]
+SPI_GetStatus           0x00001569   0x40  Code  Gb  V94XX_SPI.o [1]
+SPI_Init                0x0000152f   0x22  Code  Gb  V94XX_SPI.o [1]
+SVC_Handler             0x000015d1    0x2  Code  Gb  V94XX_ISR.o [1]
+S_GPIO_Clear_Bits       0x00000445   0x34  Code  Gb  gpio_drv.o [1]
+S_GPIO_Set_Bits         0x00000411   0x34  Code  Gb  gpio_drv.o [1]
+S_GpioInit_PIN          0x00000479   0x42  Code  Gb  gpio_drv.o [1]
+S_SPI1_INIT             0x000004c5   0x34  Code  Gb  soft_spi_drv.o [1]
+S_SPI1_TX_FRAME         0x000004f9   0x62  Code  Gb  soft_spi_drv.o [1]
+SysTick_Handler         0x000015d5   0x14  Code  Gb  V94XX_ISR.o [1]
+TMR0_IRQHandler         0x000016c3   0x14  Code  Gb  V94XX_ISR.o [1]
+TMR1_IRQHandler         0x000016d7   0x14  Code  Gb  V94XX_ISR.o [1]
+TMR2_IRQHandler         0x000016eb   0x16  Code  Gb  V94XX_ISR.o [1]
+TMR3_IRQHandler         0x00001701   0x14  Code  Gb  V94XX_ISR.o [1]
+U32K0_IRQHandler        0x00001659    0x2  Code  Gb  V94XX_ISR.o [1]
+U32K1_IRQHandler        0x0000165b    0x2  Code  Gb  V94XX_ISR.o [1]
+UART0_IRQHandler        0x0000165f   0x14  Code  Gb  V94XX_ISR.o [1]
+UART1_IRQHandler        0x00001673   0x14  Code  Gb  V94XX_ISR.o [1]
+UART2_IRQHandler        0x00001687   0x14  Code  Gb  V94XX_ISR.o [1]
+UART4_IRQHandler        0x0000169b   0x14  Code  Gb  V94XX_ISR.o [1]
+UART5_IRQHandler        0x000016af   0x14  Code  Gb  V94XX_ISR.o [1]
+__ICFEDIT_region_RAM_end__ {Abs}
+                        0x200007ff         Data  Gb  command line/config [2]
+__ICFEDIT_region_RAM_start__ {Abs}
+                        0x20000100         Data  Gb  command line/config [2]
+__NVIC_EnableIRQ        0x0000186d   0x12  Code  Lc  lib_cortex.o [1]
+__NVIC_SystemReset      0x00000801   0x12  Code  Lc  Flash_app.o [1]
+__NVIC_SystemReset      0x00001b41   0x12  Code  Lc  main.o [1]
+__NVIC_SystemReset      0x000015b5   0x12  Code  Lc  V94XX_ISR.o [1]
+__aeabi_memcpy          0x0000037d         Code  Gb  ABImemcpy.o [4]
+__aeabi_memcpy4         0x000003a5         Code  Wk  ABImemcpy.o [4]
+__aeabi_memset          0x00000321         Code  Gb  ABImemset.o [4]
+__aeabi_memset4         0x00000341         Code  Gb  ABImemset.o [4]
+__aeabi_memset8         0x00000341         Code  Gb  ABImemset.o [4]
+__cmain                 0x00001ae5         Code  Gb  cmain.o [4]
+__exit                  0x00001b1d   0x14  Code  Gb  exit.o [5]
+__iar_Memset4_word      0x0000034d         Code  Gb  ABImemset.o [4]
+__iar_Memset_word       0x0000032d         Code  Gb  ABImemset.o [4]
+__iar_data_init3        0x00001aad   0x28  Code  Gb  data_init.o [4]
+__iar_program_start     0x00001b31         Code  Gb  cstartup_M.o [4]
+__iar_systems$$module {Abs}
+                        0x00000001         Data  Gb  command line/config [2]
+__iar_zero_init3        0x00001a71   0x3c  Code  Gb  zero_init3.o [4]
+__low_level_init        0x00001b03    0x4  Code  Gb  low_level_init.o [3]
+__vector_table          0x00000000         Data  Gb  startup_target.o [1]
+_call_main              0x00001af1         Code  Gb  cmain.o [4]
+_exit                   0x00001b11         Code  Gb  cexit.o [4]
+_main                   0x00001aff         Code  Gb  cmain.o [4]
+ana_reg3_tmp            0x20000380    0x4  Data  Gb  V94XX_CLK.o [1]
+calc_crc                0x00000839   0x78  Code  Gb  Flash_app.o [1]
+clk_drv_init            0x00001a19   0x3a  Code  Gb  V94XX_CLK.o [1]
+counter                 0x20000384    0x4  Data  Gb  V94XX_ISR.o [1]
+exit                    0x00001b07    0x8  Code  Gb  exit.o [3]
+flash_check_flags       0x00000d25   0xf6  Code  Gb  Flash_app.o [1]
+g_bAppRun               0x2000037c    0x4  Data  Gb  main.o [1]
+generic_array           0x20000204  0x104  Data  Gb  Flash_app.o [1]
+is_App_Flag_rasied      0x20000388    0x1  Data  Gb  Flash_app.o [1]
+main                    0x00001b8b  0x124  Code  Gb  main.o [1]
+tx_instruction_frame    0x20000100  0x104  Data  Lc  Flash.o [1]
+
+
+[1] = D:\Vango_project_Last_SVN_\Bootloader_IAP\EWARM\Debug\Obj
+[2] = command line
+[3] = dl6M_tlf.a
+[4] = rt6M_tl.a
+[5] = shb_l.a
+
+  6 904 bytes of readonly  code memory
+     16 bytes of readonly  data memory (+ 6 absolute)
+  1 673 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

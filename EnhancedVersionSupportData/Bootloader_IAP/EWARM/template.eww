@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspace>
+    <project>
+        <path>$WS_DIR$\template.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\V94XX_template.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\V94XXA_template.ewp</path>
+    </project>
+    <batchBuild />
+</workspace>

@@ -1,0 +1,214 @@
+/**
+* @file    main.c
+* @author  Application Team
+* @version V4.3.0
+* @date    2018-09-04
+* @brief   Main program body.
+******************************************************************************/
+
+/* Includes ------------------------------------------------------------------*/
+#include "main.h"
+#include "Flash_app.h"
+#include "gpio_drv.h"
+#include "V94XX_GPIO.h"
+#include "V94XX_PMU.h"
+#include "lib_gpio.h"
+#include "lib_pmu.h"
+#include "lib_clk.h"
+#include "v_stdio.h"
+#include "soft_spi_drv.h"
+//#endif
+
+
+
+
+
+
+#define FLASH_PASS_KEY
+
+uint8_t data[5]={1,2,3,4,5};
+extern pFunction Jump_To_Application; 
+extern uint32_t JumpAddress;
+//volatile uint32_t Program_indication = 0x12345678; /* Initial condition */
+volatile uint32_t g_bAppRun;
+#ifdef V85XX
+#ifdef MTR_THREE_PH
+__root const uint8_t Boot_FirmWare_Ver[6]  @0x320 =  {'v','.','5','1','0',0};
+#else
+__root const uint8_t Boot_FirmWare_Ver[6]  @0x320 =  {'v','.','1','0','9',0};
+#endif
+#else
+#ifdef MTR_THREE_PH
+__root const uint8_t Boot_FirmWare_Ver[6]  @0x7F9=  {'v','.','5','0','8',0};
+#else
+__root const uint8_t Boot_FirmWare_Ver[6]  @0x7F9 =  {'v','.','1','0','9',0};
+#endif
+#endif
+
+/* Private functions ---------------------------------------------------------*/
+
+/**
+  * @brief  Error_Handle.
+  * @param  None
+  * @retval None
+  */
+void Error_Handle(void)
+{
+  while (1);
+}
+
+
+/**
+  * @brief  Jump to APP.
+  * @param  None.
+  * @retval None.
+**/
+ void JumpToApp(void)
+{
+  /*Jedge the stack address��0x200000000~0x20007FFF*/
+  //Program_indication = *((__IO uint32_t *)(0x0003FC00/*200000*/));
+  
+  if(/*((Program_indication == 0xABCDEF12)||(Program_indication == 0xFFFFFFFF))
+     &&*/(((*(__IO uint32_t*)ApplicationAddress) & 0x2FFF80000 ) == 0x20000000))
+  { 
+    g_bAppRun = 1;
+    /*Jump to the user code*/
+    JumpAddress = *(__IO uint32_t*) (ApplicationAddress + 4);
+    Jump_To_Application = (pFunction) JumpAddress;
+    /*Set stack top value of user code as current stack top value */
+    __set_MSP(*(__IO uint32_t*) ApplicationAddress);
+    Jump_To_Application();
+  }
+  else
+    {
+      //SerialPutString("no\n");
+     // Main_Menu();
+      Flash_app_Set_Flag_to_load_Prv();
+      NVIC_SystemReset();
+    }
+}
+
+/**
+  * @brief  Main program.
+  * @param  None
+  * @retval None
+  */
+
+int main(void)
+{
+    Delay_ms(50);
+  __disable_irq();
+//  __enable_irq();
+  //disable watch dog
+  PMU->WDTPASS = 0xAA5555AA;
+  PMU->WDTEN &= ~PMU_WDTEN_WDTEN;
+  PMU->WDTPASS = 0xAA5555AA;
+  PMU->WDTEN &= ~PMU_WDTEN_WDTEN;
+    ANA->REG7 = 0;
+    ANA->REGA = 0;
+    clk_drv_init(1);
+//  while (!(CLK_GetPLLLockStatus(CLK_STATUS_LOCKL)));
+  #if 1
+  
+  S_GpioInit_PIN(RFID_MODULE_ENABLE_PORT ,RFID_MODULE_ENABLE_PIN,GPIO_Mode_OUTPUT_CMOS );  
+
+   S_GPIO_Set_Bits(I2C_EXTRA_PORT,I2C_EXTRA_PIN);
+  S_GPIO_Set_Bits(I2C_PORT, I2C_DTA_PIN);
+  S_GPIO_Set_Bits(I2C_PORT, I2C_CLK_PIN); 
+   S_GpioInit_PIN(Security_Chip_ENABLE_PORT, Security_Chip_ENABLE_PIN , S_GPIO_Mode_INPUT); 
+   //S_GPIO_Clear_Bits(Security_Chip_ENABLE_PORT,Security_Chip_ENABLE_PIN); 
+    
+   
+  // RFID Module Disable
+  S_GPIO_Set_Bits(RFID_MODULE_ENABLE_PORT,RFID_MODULE_ENABLE_PIN);
+  Delay_ms(50);
+   S_GPIO_Clear_Bits(RFID_MODULE_ENABLE_PORT,RFID_MODULE_ENABLE_PIN);
+    /* Configure i2c extra, output low  mode */
+  S_GpioInit_PIN(I2C_EXTRA_PORT,I2C_EXTRA_PIN,GPIO_Mode_OUTPUT_CMOS); 
+
+  I2C_Cmd(DISABLE);
+  
+  S_GpioInit_PIN(I2C_PORT,(I2C_DTA_PIN|I2C_CLK_PIN),GPIO_Mode_OUTPUT_CMOS);
+  S_GPIO_Set_Bits(I2C_EXTRA_PORT,I2C_EXTRA_PIN);
+  Delay_ms(50);
+  S_GPIO_Clear_Bits(I2C_EXTRA_PORT,I2C_EXTRA_PIN);
+  
+  S_GPIO_Set_Bits(I2C_PORT, I2C_DTA_PIN);
+  S_GPIO_Set_Bits(I2C_PORT, I2C_CLK_PIN);
+  Delay_ms(50);
+  S_GPIO_Clear_Bits(I2C_PORT, I2C_DTA_PIN);
+  S_GPIO_Clear_Bits(I2C_PORT, I2C_CLK_PIN);
+  Delay_ms(50);
+  S_GPIO_Set_Bits(I2C_PORT, I2C_DTA_PIN);
+  S_GPIO_Set_Bits(I2C_PORT, I2C_CLK_PIN); 
+  
+  S_GpioInit_PIN(SOFTSPI_CS_PORT, SOFTSPI_CS_PIN , S_GPIO_Mode_OUTPUT_CMOS);
+  S_GPIO_Clear_Bits(SOFTSPI_CS_PORT, SOFTSPI_CS_PIN);
+  S_GPIO_Set_Bits(SOFTSPI_CS_PORT, SOFTSPI_CS_PIN);   
+ //  Delay_ms(100);
+ // S_GPIO_Clear_Bits(I2C_PORT, I2C_DTA_PIN);
+ // S_GPIO_Clear_Bits(I2C_PORT, I2C_CLK_PIN);
+
+#endif
+  
+ 
+  /*unlock Flash*/
+  FLASH->PASS = 0x55AAAA55;
+  if (!PMU_GetPowerStatus(PMU_PWRSTS_VDCINDROP) )
+  {
+ //   ANA->REG7 &= ~ANA_REG7_SWT2VDD;
+ //ANA->REGA &= ~ANA_REGA_SWT2BAT1;
+    FLASH_gInit();
+    /////////flash testing////////
+#if 0       
+// func to check the Flash work or not
+static uint8_t Read[4]={1,1,1,1};
+static uint8_t write[4]={10,20,30,40};
+
+  
+    FLASH_gEraseSector_ByIndex(0);
+    Delay_ms(100);
+
+    uint8_t addr[4]={0x00,0x00,0x00,0x00};
+    FLASH_gReadPage(addr,Read,sizeof(Read));
+    
+    FLASH_gWritePage(addr,write,sizeof(write));
+    memset(Read,0,sizeof(Read));
+    FLASH_gReadPage(addr,Read,sizeof(Read));
+#endif
+    
+    Flash_app_task ();
+    RTC_init();
+  }
+
+  /*Jump to user code*/
+  JumpToApp();    
+
+  while (1)
+  {
+    PMU->WDTCLR = 0x55AAAA55;
+  }
+}
+
+
+#ifndef  ASSERT_NDEBUG
+/**
+  * @brief  Reports the name of the source file and the source line number
+  *         where the assert_errhandler error has occurred.
+  * @param  file: pointer to the source file name
+  * @param  line: assert_errhandler error line source number
+  * @retval None
+  */
+void assert_errhandler(uint8_t* file, uint32_t line)
+{ 
+  /* User can add his own implementation to report the file name and line number,
+     ex: printf("Wrong parameters value: file %s on line %d\r\n", file, line) */
+
+  /* Infinite loop */
+  while (1)
+  {
+  }
+}
+#endif
+
+/*********************************** END OF FILE ******************************/

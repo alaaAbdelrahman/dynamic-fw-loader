@@ -1,0 +1,28 @@
+define memory mem with size = 4G;
+
+define region TEXT_region =
+    mem:[from 0x0003C000 to 0x0003DFFF];
+
+define region DATA_region =
+    mem:[from 0x20006000 to 0x200067FF];
+
+do not initialize { section .data };
+do not initialize { section .bss  };
+
+keep { section .module_func_table };
+keep { section .module_code };
+
+place in TEXT_region
+{
+    readonly section .module_code,
+    readonly section .rodata,
+    readonly section .got,
+    readonly section .module_func_table,
+    readonly                              /* catches ALL other ro code from Flash.o etc */
+};
+
+place in DATA_region
+{
+    readwrite section .data,
+    zi        section .bss
+};

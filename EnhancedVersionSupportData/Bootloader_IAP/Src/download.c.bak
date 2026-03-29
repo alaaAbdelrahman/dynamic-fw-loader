@@ -1,0 +1,60 @@
+/**
+  ******************************************************************************
+  * @file    download.c
+  * @author  Application Team
+  * @version V4.3.0
+  * @date    2018-09-04
+  * @brief   
+  ******************************************************************************
+  * @attention
+  *
+  *
+  ******************************************************************************
+  */
+
+#include "common.h"
+
+extern uint8_t file_name[FILE_NAME_LENGTH];
+uint8_t tab_1024[1024] =
+{
+  0
+};
+
+/**
+  * @brief  Receive file via Serial.
+  * @inparam   None.
+  * @outparam  None.
+  * @retval None.
+**/
+void SerialDownload(void)
+{
+#if 0
+  int32_t Size = 0;
+
+  SerialPutString("Waiting for the file to be sent ... (press 'a' to abort)\n\r");
+  Size = Ymodem_Receive(&tab_1024[0]);
+  if (Size > 0)
+  {
+    SerialPutString("\r\n IAP Completed Successfully!\r\n");
+    /* system soft reset to execute the application*/
+               NVIC_SystemReset();
+
+  }
+  else if (Size == -1)
+  {
+    SerialPutString("\n\n\rThe image size is too large!\n\r");
+  }
+  else if (Size == -2)
+  {
+    SerialPutString("\n\n\rVerification failed!\n\r");
+  }
+  else if (Size == -3)
+  {
+    SerialPutString("\r\n\nAborted by user.\n\r");
+  }
+  else
+  {
+    SerialPutString("\n\rFailed to receive the file!\n\r");
+  }
+#endif
+}

@@ -1,0 +1,1096 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+    <fileVersion>2</fileVersion>
+    <fileChecksum>2463173875</fileChecksum>
+    <configuration>
+        <name>Debug</name>
+        <outputs>
+            <file>$PROJ_DIR$\Debug\Obj\v_stdio.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_flash.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_spi.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\ymodem.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\target_isr.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_SPI.o</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Config_Full.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\soft_spi_intf.pbi</file>
+            <file>$TOOLKIT_DIR$\inc\c\ycheck.h</file>
+            <file>$PROJ_DIR$\..\Src\Flash.h</file>
+            <file>$TOOLKIT_DIR$\CMSIS\Core\Include\core_cm0.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\stdio.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\common.__cstat.et</file>
+            <file>$TOOLKIT_DIR$\lib\dl6M_tlf.a</file>
+            <file>$PROJ_DIR$\Debug\Obj\System_V94XX.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_GPIO.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\i2c_drv.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\soft_spi_drv.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_clk.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_GPIO.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_PMU.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\main.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_CLK.__cstat.et</file>
+            <file>$TOOLKIT_DIR$\inc\c\iccarm_builtin.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\gpio_drv.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_pmu.pbi</file>
+            <file>$TOOLKIT_DIR$\inc\c\string.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\main.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Exe\V94XXA_template.out</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_spi.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_ISR.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\ymodem.o</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Product_string.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\v_stdio.__cstat.et</file>
+            <file>$TOOLKIT_DIR$\CMSIS\Core\Include\cmsis_compiler.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\System_V94XX.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_gpio.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_cortex.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\soft_spi_intf.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_cortex.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_RTC.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_RTC.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_i2c.o</file>
+            <file>$TOOLKIT_DIR$\CMSIS\Core\Include\cmsis_iccarm.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\common.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_i2c.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\Flash_app.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\Flash_app.__cstat.et</file>
+            <file>$TOOLKIT_DIR$\lib\m6M_tl.a</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Defaults.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_ISR.pbi</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Product.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\target_isr.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_I2C.o</file>
+            <file>$PROJ_DIR$\Debug\List\V94XXA_template.map</file>
+            <file>$PROJ_DIR$\Debug\Obj\common.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\System_V94XX.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\i2c_drv.o</file>
+            <file>$TOOLKIT_DIR$\inc\c\stdint.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_clk.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_FLASH.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_rtc.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\soft_spi_intf.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_ISR.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\gpio_drv.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_CLK.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_spi.__cstat.et</file>
+            <file>$TOOLKIT_DIR$\CMSIS\Core\Include\cmsis_version.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\V94XX_LoadNVR.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V85XX\inc\target.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\V94XX_CLK.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\V94XX_GPIO.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\V94XX_CORTEX.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\V94XX_ISR.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V85XX\src\lib_spi.c</file>
+            <file>$PROJ_DIR$\..\Libraries\V85XX\src\target_isr.c</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\type_def.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\V94XX_Conf.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\V94XX_PMU.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\src\System_V94XX.c</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_CLK.c</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_FLASH.c</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_GPIO.c</file>
+            <file>$PROJ_DIR$\..\Libraries\V85XX\src\lib_flash.c</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\V94XX_CodeRAM.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_I2C.c</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\V94XX_SPI.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V85XX\src\lib_i2c.c</file>
+            <file>$PROJ_DIR$\..\Libraries\V85XX\src\lib_gpio.c</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\V94XX.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V85XX\src\lib_pmu.c</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\V94XX_RTC.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V85XX\src\lib_clk.c</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\System_V94XX.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\V94XX_FLASH.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V85XX\src\lib_rtc.c</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\inc\V94XX_I2C.h</file>
+            <file>$PROJ_DIR$\..\Libraries\CMSIS\device\v_stdio.c</file>
+            <file>$PROJ_DIR$\..\Libraries\CMSIS\include\lib_cortex.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V85XX\inc\lib_gpio.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V85XX\inc\lib_pmu.h</file>
+            <file>$PROJ_DIR$\startup_V94XX.s</file>
+            <file>$PROJ_DIR$\..\Libraries\CMSIS\device\main.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V85XX\inc\lib_clk.h</file>
+            <file>$PROJ_DIR$\..\Libraries\CMSIS\device\lib_cortex.c</file>
+            <file>$PROJ_DIR$\..\Libraries\CMSIS\device\v_stdio.h</file>
+            <file>$PROJ_DIR$\..\Src\i2c_drv.c</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_ISR.c</file>
+            <file>$PROJ_DIR$\..\Src\ymodem.c</file>
+            <file>$PROJ_DIR$\..\Src\soft_spi_intf.c</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_flash.pbi</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_SPI.c</file>
+            <file>$PROJ_DIR$\..\Src\ymodem.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\i2c_drv.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_CLK.pbi</file>
+            <file>$PROJ_DIR$\..\Src\Flash_app.c</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_SPI.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\Flash.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_SPI.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\main.o</file>
+            <file>$PROJ_DIR$\..\Src\gpio_drv.c</file>
+            <file>$TOOLKIT_DIR$\inc\c\ysizet.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_GPIO.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_pmu.o</file>
+            <file>$PROJ_DIR$\..\Src\gpio_drv.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_PMU.c</file>
+            <file>$PROJ_DIR$\..\Src\FLASH_Addresses.h</file>
+            <file>$PROJ_DIR$\..\Src\soft_spi_drv.c</file>
+            <file>$PROJ_DIR$\..\Src\common.c</file>
+            <file>$PROJ_DIR$\..\Src\main.c</file>
+            <file>$PROJ_DIR$\..\Src\i2c_drv.h</file>
+            <file>$PROJ_DIR$\..\Src\common.h</file>
+            <file>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_RTC.c</file>
+            <file>$PROJ_DIR$\..\Src\Flash.c</file>
+            <file>$PROJ_DIR$\..\Src\soft_spi_drv.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\v_stdio.o</file>
+            <file>$PROJ_DIR$\..\Src\Flash_app.h</file>
+            <file>$PROJ_DIR$\..\Src\soft_spi_intf.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_clk.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_PMU.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_FLASH.o</file>
+            <file>$PROJ_DIR$\Debug\Exe\V94XXA_template.hex</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_RTC.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\startup_V94XX.o</file>
+            <file>$TOOLKIT_DIR$\inc\c\yvals.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\gpio_drv.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\soft_spi_drv.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_rtc.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_FLASH.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\soft_spi_drv.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_flash.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\Flash.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\Flash_app.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_pmu.__cstat.et</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_i2c.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_I2C.__cstat.et</file>
+            <file>$PROJ_DIR$\..\Src\config.h</file>
+            <file>$TOOLKIT_DIR$\lib\rt6M_tl.a</file>
+            <file>$PROJ_DIR$\Debug\Obj\ymodem.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\target_isr.o</file>
+            <file>$PROJ_DIR$\V94XXA_flash.icf</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_gpio.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_cortex.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_rtc.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_PMU.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\lib_gpio.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\Flash.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\V94XX_I2C.pbi</file>
+            <file>$TOOLKIT_DIR$\lib\shb_l.a</file>
+        </outputs>
+        <file>
+            <name>$PROJ_DIR$\Debug\Exe\V94XXA_template.out</name>
+            <outputs>
+                <tool>
+                    <name>OBJCOPY</name>
+                    <file> 141</file>
+                </tool>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 54</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 160 44 166 46 64 57 138 162 1 165 42 123 61 2 119 149 38 143 35 159 65 140 15 53 30 20 41 5 135 31 168 157 48 13</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\lib_spi.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 29</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 2</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 66</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 51 144 58 8 49 6 156</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\target_isr.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 52</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 159</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 4</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 51 144 58 8 49 6 156</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\System_V94XX.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 14</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 35</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 56</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 89 70 156 67 58 84 91 8 51 77 144 78 93 49 6 10 76 71 86 34 43 23 94 96 68 72</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51 89 10 67 34 43 23 76 93 77 70 94 71 96 78 91 86 68 84 72</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_CLK.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 114</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 65</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 22</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 77 89 156 8 144 91 78 70 58 67 84 10 93 76 71 86 49 6 51 34 43 23 94 96 68 72</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51 70 89 10 67 34 43 23 76 93 77 94 71 96 78 91 86 68 84 72</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_FLASH.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 148</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 140</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 60</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 89 34 8 68 58 6 23 156 94 76 43 96 70 144 49 51 93 91 72 10 77 67 71 78 86 84</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51 94 89 10 67 34 43 23 76 93 77 70 71 96 78 91 86 68 84 72</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_GPIO.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 122</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 15</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 19</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 144 77 8 156 58 78 71 49 6 67 70 84 89 51 10 93 76 86 34 43 23 94 96 91 68 72</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51 71 89 10 67 34 43 23 76 93 77 70 94 96 78 91 86 68 84 72</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\lib_flash.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 110</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 1</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 150</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 51 144 58 8 49 6 156</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_I2C.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 167</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 53</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 155</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 72 58 94 156 93 91 96 8 76 34 43 23 68 89 144 49 6 51 10 77 67 70 71 78 86 84</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51 96 89 10 67 34 43 23 76 93 77 70 94 71 78 91 86 68 84 72</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\lib_i2c.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 154</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 42</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 45</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 51 144 58 8 49 6 156</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\lib_gpio.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 161</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 165</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 36</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 51 144 58 8 49 6 156</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\lib_pmu.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 25</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 123</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 153</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 51 144 58 8 49 6 156</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\lib_clk.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 18</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 138</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 59</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 51 144 58 8 49 6 156</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\lib_rtc.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 163</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 61</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 147</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 51 144 58 8 49 6 156</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\CMSIS\device\v_stdio.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 0</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 135</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 33</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 76 112 58 43 96 156 89 144 34 23 68 121 11 70 8 49 93 94 91 72 105 6 51 10 77 67 71 78 86 84</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 105 58 8 144 49 6 51 156 70 89 10 67 34 43 23 76 93 77 94 71 96 78 91 86 68 84 72 11 121 112</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\startup_V94XX.s</name>
+            <outputs>
+                <tool>
+                    <name>AARM</name>
+                    <file> 143</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\CMSIS\device\lib_cortex.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 39</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 162</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 37</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 89 70 156 49 6 10 93 84 144 77 78 58 8 51 34 76 71 86 98 67 43 23 94 96 91 68 72</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 98 156 58 8 144 49 6 51 89 10 67 34 43 23 76 93 77 70 94 71 96 78 91 86 68 84 72</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>[ROOT_NODE]</name>
+            <outputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 54 28</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Src\i2c_drv.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 16</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 57</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 113</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 89 58 72 94 8 156 93 91 76 34 43 23 96 68 124 144 49 6 51 10 77 67 70 71 78 86 84 130</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 130 156 58 8 144 49 6 51 124 89 10 67 34 43 23 76 93 77 70 94 71 96 78 91 86 68 84 72</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_ISR.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 50</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 30</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 63</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 6 89 156 8 49 76 86 11 102 136 58 10 93 71 144 73 51 77 67 70 78 84 121 34 43 23 94 96 91 68 72 112 32 131 26 9 126</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51 73 89 10 67 34 43 23 76 93 77 70 94 71 96 78 91 86 68 84 72 102 11 121 131 26 32 112 136 9 126</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Src\ymodem.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 158</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 31</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 3</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 58 70 156 89 144 112 8 84 11 121 76 34 43 23 77 78 131 49 6 51 26 32 10 93 67 71 86 69 94 96 91 68 72</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 69 156 58 8 144 49 6 51 131 11 121 26 32 89 10 67 34 43 23 76 93 77 70 94 71 96 78 91 86 68 84 72 112</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Src\soft_spi_intf.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 7</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 38</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 62</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 134 156 89 71 76 86 49 6 10 93 144 51 58 77 67 70 78 84 137 99 8 34 43 23 94 96 91 68 72</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 137 134 156 58 8 144 49 6 51 71 89 10 67 34 43 23 76 93 77 70 94 96 78 91 86 68 84 72 99</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_SPI.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 118</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 5</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 116</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 49 72 58 89 156 8 6 94 86 93 91 144 51 76 34 43 23 96 68 10 77 67 70 71 78 84</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51 86 89 10 67 34 43 23 76 93 77 70 94 71 96 78 91 68 84 72</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Src\Flash_app.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 152</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 46</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 47</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 70 156 144 11 89 9 77 121 58 67 84 126 8 112 32 10 93 78 26 102 49 6 51 131 76 34 43 23 71 86 136 94 96 91 68 72</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 136 156 58 8 144 49 6 51 9 126 89 10 67 34 43 23 76 93 77 70 94 71 96 78 91 86 68 84 72 102 11 121 131 26 32 112</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Src\gpio_drv.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 24</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 64</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 145</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 89 8 76 43 96 58 34 23 68 156 93 94 91 72 71 144 49 6 51 10 77 67 70 78 86 84 124</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 124 156 58 8 144 49 6 51 89 10 67 34 43 23 76 93 77 70 94 71 96 78 91 86 68 84 72</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_PMU.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 164</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 20</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 139</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 156 89 78 84 77 144 72 51 58 67 70 71 49 6 10 93 76 86 8 34 43 23 94 96 91 68</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51 78 89 10 67 34 43 23 76 93 77 70 94 71 96 91 86 68 84 72</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Src\soft_spi_drv.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 17</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 149</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 146</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 34 156 68 58 23 8 76 43 96 89 93 94 91 72 134 144 49 6 51 10 77 67 70 71 78 86 84 124 99</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 124 156 58 8 144 49 6 51 89 10 67 34 43 23 76 93 77 70 94 71 96 78 91 86 68 84 72 134 99</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Src\common.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 55</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 44</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 12</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 8 144 91 93 89 156 112 49 6 58 94 72 11 121 51 76 34 43 23 96 68 26 32 10 77 67 70 71 78 86 84 131</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 131 11 8 144 49 6 51 121 26 32 156 58 89 10 67 34 43 23 76 93 77 70 94 71 96 78 91 86 68 84 72 112</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Src\main.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 21</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 119</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 27</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 156 72 8 144 76 105 43 89 78 49 6 58 34 23 94 124 100 131 121 51 26 93 91 71 136 99 103 134 11 112 32 10 77 67 96 68 102 70 86 84 9 126</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 102 11 8 144 49 6 51 121 131 26 32 156 58 89 10 67 34 43 23 76 93 77 70 94 71 96 78 91 86 68 84 72 112 136 9 126 124 99 100 103 105</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_RTC.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 40</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 41</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 142</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 10 93 156 89 70 71 91 58 8 49 6 76 86 144 51 77 67 78 84 34 43 23 94 96 68 72</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 156 58 8 144 49 6 51 91 89 10 67 34 43 23 76 93 77 70 94 71 96 78 86 68 84 72</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\Src\Flash.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 117</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 166</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 151</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 89 77 6 156 8 49 58 144 134 67 76 86 137 124 51 99 10 93 71 70 26 105 126 121 32 34 43 78 84 9 23 94 96 91 68 72</file>
+                </tool>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 9 126 156 58 8 144 49 6 51 89 10 67 34 43 23 76 93 77 70 94 71 96 78 91 86 68 84 72 26 121 32 137 134 99 105 124</file>
+                </tool>
+            </inputs>
+        </file>
+        <forcedrebuild>
+            <name>[MULTI_TOOL]</name>
+            <tool>ILINK</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\lib_spi.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\target_isr.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\System_V94XX.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_CLK.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_FLASH.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_GPIO.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\lib_flash.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_I2C.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\lib_i2c.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\lib_gpio.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\lib_pmu.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\lib_clk.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V85XX\src\lib_rtc.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\CMSIS\device\v_stdio.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\CMSIS\device\lib_cortex.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Src\i2c_drv.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_ISR.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Src\ymodem.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Src\soft_spi_intf.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_SPI.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Src\Flash_app.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Src\gpio_drv.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_PMU.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Src\soft_spi_drv.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Src\common.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Src\main.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Libraries\V94XX\src\V94XX_RTC.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\Src\Flash.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+    </configuration>
+    <configuration>
+        <name>Release</name>
+        <outputs />
+        <forcedrebuild>
+            <name>[MULTI_TOOL]</name>
+            <tool>ILINK</tool>
+        </forcedrebuild>
+    </configuration>
+</project>

@@ -1,0 +1,279 @@
+###############################################################################
+#
+# IAR ELF Linker V8.22.1.15669/W32 for ARM                29/Mar/2026  17:58:16
+# Copyright 2007-2018 IAR Systems AB.
+#
+#    Output file  =  
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Exe\V94XX_template.out
+#    Map file     =  
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\List\V94XX_template.map
+#    Command line =  
+#        -f C:\Users\IT\AppData\Local\Temp\EW283F.tmp
+#        (D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\bootloader_module.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\common.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\Flash.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\Flash_app.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\gpio_drv.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\i2c_drv.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\lib_clk.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\lib_cortex.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\lib_flash.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\lib_gpio.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\lib_i2c.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\lib_pmu.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\lib_rtc.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\lib_spi.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\soft_spi_drv.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\soft_spi_intf.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\System_V94XX.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\target_isr.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\V94XX_CLK.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\V94XX_FLASH.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\V94XX_GPIO.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\V94XX_I2C.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\V94XX_PMU.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\V94XX_RTC.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\V94XX_SPI.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\v_stdio.o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj\ymodem.o
+#        --redirect _Printf=_PrintfFull --redirect _Scanf=_ScanfFull -o
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Exe\V94XX_template.out
+#        --map
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\List\V94XX_template.map
+#        --config
+#        D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\V94XX_flash.icf
+#        --no_entry --vfe --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"P1":  place in [from 0x0003c000 to 0x0003dfff] {
+          ro section .module_code, ro section .rodata, ro section .got,
+          ro section .module_func_table, ro };
+"P2":  place in [from 0x20006000 to 0x200067ff] {
+          rw section .data, zi section .bss };
+do not initialize { section .bss };
+keep { section .module_func_table };
+keep { section .module_code };
+
+No sections matched the following patterns:
+
+  ro section .got     in "P1"
+  ro section .rodata  in "P1"
+  rw section .data    in "P2"
+
+
+  Section             Kind        Address    Size  Object
+  -------             ----        -------    ----  ------
+"P1":                                      0x1590
+  V94XX_template.out  ro code  0x0003c000   0x6f0  Flash_app.o [1]
+  V94XX_template.out  ro code  0x0003c6f0   0x578  Flash.o [1]
+  .text               ro code  0x0003cc68    0x5c  ABImemset.o [3]
+  .text               ro code  0x0003ccc4    0x5c  ABImemcpy.o [3]
+  V94XX_template.out  ro code  0x0003cd20    0x5c  V94XX_FLASH.o [1]
+  V94XX_template.out  ro code  0x0003cd7c    0xb4  gpio_drv.o [1]
+  V94XX_template.out  ro code  0x0003ce30   0x114  soft_spi_drv.o [1]
+  V94XX_template.out  ro code  0x0003cf44    0x50  v_stdio.o [1]
+  V94XX_template.out  ro code  0x0003cf94    0xb4  V94XX_GPIO.o [1]
+  V94XX_template.out  ro code  0x0003d048    0xb8  V94XX_SPI.o [1]
+  V94XX_template.out  ro code  0x0003d100   0x1e2  V94XX_CLK.o [1]
+  V94XX_template.out  ro code  0x0003d2e4    0xbc  V94XX_RTC.o [1]
+  V94XX_template.out  ro code  0x0003d3a0    0x20  lib_cortex.o [1]
+  .module_code        ro code  0x0003d3c0   0x17c  bootloader_module.o [1]
+  V94XX_template.out  ro code  0x0003d53c    0x1c  V94XX_I2C.o [1]
+  V94XX_template.out  ro code  0x0003d558    0x14  V94XX_PMU.o [1]
+  V94XX_template.out  ro code  0x0003d56c    0x1c  bootloader_module.o [1]
+  .module_func_table  const    0x0003d588     0x8  bootloader_module.o [1]
+                             - 0x0003d590  0x1590
+
+"P2":                                       0x283
+  .bss                uninit   0x20006000   0x104  Flash.o [1]
+  .bss                uninit   0x20006104   0x104  Flash_app.o [1]
+  .bss                uninit   0x20006208    0x60  Flash_app.o [1]
+  .bss                uninit   0x20006268     0xc  Flash.o [1]
+  .bss                uninit   0x20006274     0x4  common.o [1]
+  .bss                uninit   0x20006278     0x4  common.o [1]
+  .bss                uninit   0x2000627c     0x4  V94XX_CLK.o [1]
+  .bss                uninit   0x20006280     0x2  V94XX_FLASH.o [1]
+  .bss                uninit   0x20006282     0x1  Flash_app.o [1]
+                             - 0x20006283   0x283
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module               ro code  ro data  rw data
+    ------               -------  -------  -------
+D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj: [1]
+    Flash.o                1 400               272
+    Flash_app.o            1 776               357
+    V94XX_CLK.o              482                 4
+    V94XX_FLASH.o             92                 2
+    V94XX_GPIO.o             180
+    V94XX_I2C.o               28
+    V94XX_PMU.o               20
+    V94XX_RTC.o              188
+    V94XX_SPI.o              184
+    bootloader_module.o      408        8
+    common.o                                     8
+    gpio_drv.o               180
+    lib_cortex.o              32
+    soft_spi_drv.o           276
+    v_stdio.o                 80
+    ----------------------------------------------
+    Total:                 5 326        8      643
+
+command line: [2]
+    ----------------------------------------------
+    Total:
+
+rt6M_tl.a: [3]
+    ABImemcpy.o               92
+    ABImemset.o               92
+    ----------------------------------------------
+    Total:                   184
+
+    Gaps                       2
+--------------------------------------------------
+    Grand Total:           5 512        8      643
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                      Address   Size  Type      Object
+-----                      -------   ----  ----      ------
+Address_Increment_byPage
+                        0x0003c925   0x26  Code  Lc  Flash.o [1]
+BS_check_all_with_Value
+                        0x0003c0b1   0x28  Code  Gb  Flash_app.o [1]
+BS_check_all_zeros      0x0003c013   0x26  Code  Gb  Flash_app.o [1]
+CLK_ClockConfig         0x0003d101  0x194  Code  Gb  V94XX_CLK.o [1]
+CORTEX_NVIC_EnableIRQ   0x0003d3b9    0x8  Code  Gb  lib_cortex.o [1]
+Delay_ms                0x0003cf79   0x16  Code  Gb  v_stdio.o [1]
+Delay_us                0x0003cf45   0x34  Code  Gb  v_stdio.o [1]
+FLASH_Avaliable         0x0003c7a1   0x22  Code  Gb  Flash.o [1]
+FLASH_Enable_Write      0x0003c7c3   0x6a  Code  Gb  Flash.o [1]
+FLASH_Form_Instruction  0x0003c6f1   0x34  Code  Gb  Flash.o [1]
+FLASH_Handle_ReadWriteOperantion
+                        0x0003c94b   0x66  Code  Gb  Flash.o [1]
+FLASH_ProgramWord       0x0003cd21   0x4e  Code  Gb  V94XX_FLASH.o [1]
+FLASH_Read_Status_Register
+                        0x0003c725   0x7c  Code  Gb  Flash.o [1]
+FLASH_Write_Status_Register
+                        0x0003c82d   0x6a  Code  Gb  Flash.o [1]
+FLASH_gEraseSector_ByIndex
+                        0x0003cba5   0x3a  Code  Gb  Flash.o [1]
+FLASH_gInit             0x0003c897   0x10  Code  Gb  Flash.o [1]
+FLASH_gRead             0x0003cb39    0xa  Code  Gb  Flash.o [1]
+FLASH_gReadPage         0x0003ca19   0x78  Code  Gb  Flash.o [1]
+FLASH_gRead_ByIndex     0x0003cb43   0x62  Code  Gb  Flash.o [1]
+FLASH_gSectorErase      0x0003cbdf   0x7c  Code  Gb  Flash.o [1]
+FLASH_gWrite            0x0003c9b1    0xa  Code  Gb  Flash.o [1]
+FLASH_gWritePage        0x0003c8a7   0x74  Code  Gb  Flash.o [1]
+FLASH_gWrite_ByIndex    0x0003c9bb   0x5e  Code  Gb  Flash.o [1]
+FlASH_SelectOperation   0x0003ca91   0xa2  Code  Gb  Flash.o [1]
+FlASH_SelectOperation::datainformation
+                        0x20006268    0xc  Data  Lc  Flash.o [1]
+Flash_Image_Info_arr    0x20006208   0x60  Data  Gb  Flash_app.o [1]
+Flash_app_Erase_Image   0x0003c1e9   0x22  Code  Gb  Flash_app.o [1]
+Flash_app_From_External_TO_Internal
+                        0x0003c24d  0x240  Code  Gb  Flash_app.o [1]
+Flash_app_From_Internal_TO_External
+                        0x0003c48f   0x96  Code  Gb  Flash_app.o [1]
+Flash_app_Get_Image_Info
+                        0x0003c0fd   0x38  Code  Gb  Flash_app.o [1]
+Flash_app_Save_Bytes_To_Image
+                        0x0003c145   0xa4  Code  Gb  Flash_app.o [1]
+Flash_app_Set_Flag_to_load_Prv
+                        0x0003c219   0x34  Code  Gb  Flash_app.o [1]
+Flash_app_init          0x0003c0d9   0x24  Code  Gb  Flash_app.o [1]
+Flash_app_task          0x0003c631   0xb0  Code  Gb  Flash_app.o [1]
+GPIOA_Init              0x0003cfe3   0x40  Code  Gb  V94XX_GPIO.o [1]
+GPIOA_ResetBits         0x0003d03b    0x8  Code  Gb  V94XX_GPIO.o [1]
+GPIOA_SetBits           0x0003d02b    0x8  Code  Gb  V94XX_GPIO.o [1]
+GPIOBToF_Init           0x0003cf95   0x4e  Code  Gb  V94XX_GPIO.o [1]
+GPIOBToF_ResetBits      0x0003d033    0x8  Code  Gb  V94XX_GPIO.o [1]
+GPIOBToF_SetBits        0x0003d023    0x8  Code  Gb  V94XX_GPIO.o [1]
+I2C_Cmd                 0x0003d53d   0x18  Code  Gb  V94XX_I2C.o [1]
+Images_Sector_Start_arr
+                        0x0003c20c    0xc  Data  Gb  Flash_app.o [1]
+Info_Image_Page_Index_arr
+                        0x0003c6e8    0x8  Data  Gb  Flash_app.o [1]
+JumpAddress             0x20006278    0x4  Data  Gb  common.o [1]
+Jump_To_Application     0x20006274    0x4  Data  Gb  common.o [1]
+PMU_GetPowerStatus      0x0003d559   0x10  Code  Gb  V94XX_PMU.o [1]
+RTC_INTConfig           0x0003d311   0x1c  Code  Gb  V94XX_RTC.o [1]
+RTC_PrescalerConfig     0x0003d32d   0x26  Code  Gb  V94XX_RTC.o [1]
+RTC_WaitForSynchro      0x0003d2fb   0x16  Code  Gb  V94XX_RTC.o [1]
+RTC_WriteProtection     0x0003d2e5   0x16  Code  Gb  V94XX_RTC.o [1]
+RTC_init                0x0003d353   0x28  Code  Gb  V94XX_RTC.o [1]
+SPI1_rx_frame           0x0003cec7   0x72  Code  Gb  soft_spi_drv.o [1]
+SPI_Cmd                 0x0003d09d   0x18  Code  Gb  V94XX_SPI.o [1]
+SPI_DeviceInit          0x0003d049   0x32  Code  Gb  V94XX_SPI.o [1]
+SPI_GetStatus           0x0003d0b5   0x40  Code  Gb  V94XX_SPI.o [1]
+SPI_Init                0x0003d07b   0x22  Code  Gb  V94XX_SPI.o [1]
+S_GPIO_Clear_Bits       0x0003cdb1   0x34  Code  Gb  gpio_drv.o [1]
+S_GPIO_Set_Bits         0x0003cd7d   0x34  Code  Gb  gpio_drv.o [1]
+S_GpioInit_PIN          0x0003cde5   0x42  Code  Gb  gpio_drv.o [1]
+S_SPI1_INIT             0x0003ce31   0x34  Code  Gb  soft_spi_drv.o [1]
+S_SPI1_TX_FRAME         0x0003ce65   0x62  Code  Gb  soft_spi_drv.o [1]
+__NVIC_EnableIRQ        0x0003d3a1   0x12  Code  Lc  lib_cortex.o [1]
+__NVIC_SystemReset      0x0003d56d   0x1c  Code  Lc  bootloader_module.o [1]
+__NVIC_SystemReset      0x0003c001   0x12  Code  Lc  Flash_app.o [1]
+__aeabi_memcpy          0x0003ccc5         Code  Gb  ABImemcpy.o [3]
+__aeabi_memcpy4         0x0003cced         Code  Wk  ABImemcpy.o [3]
+__aeabi_memset          0x0003cc69         Code  Gb  ABImemset.o [3]
+__aeabi_memset4         0x0003cc89         Code  Gb  ABImemset.o [3]
+__aeabi_memset8         0x0003cc89         Code  Gb  ABImemset.o [3]
+__iar_Memset4_word      0x0003cc95         Code  Gb  ABImemset.o [3]
+__iar_Memset_word       0x0003cc75         Code  Gb  ABImemset.o [3]
+__iar_systems$$module {Abs}
+                        0x00000001         Data  Gb  command line/config [2]
+ana_reg3_tmp            0x2000627c    0x4  Data  Gb  V94XX_CLK.o [1]
+bootloader_jump_to_app  0x0003d4e1   0x36  Code  Gb  bootloader_module.o [1]
+bootloader_run          0x0003d3c1  0x120  Code  Gb  bootloader_module.o [1]
+calc_crc                0x0003c039   0x78  Code  Gb  Flash_app.o [1]
+clk_drv_init            0x0003d2a9   0x3a  Code  Gb  V94XX_CLK.o [1]
+flash_check_flags       0x0003c52d   0xf8  Code  Gb  Flash_app.o [1]
+generic_array           0x20006104  0x104  Data  Gb  Flash_app.o [1]
+is_App_Flag_rasied      0x20006282    0x1  Data  Gb  Flash_app.o [1]
+module_func_table       0x0003d588    0x8  Data  Gb  bootloader_module.o [1]
+timeout_flash           0x20006280    0x2  Data  Gb  V94XX_FLASH.o [1]
+tx_instruction_frame    0x20006000  0x104  Data  Lc  Flash.o [1]
+
+
+[1] = D:\ElsewedyElectrometer\FinalVersion\EnhancedVersionSupportData\Bootloader_IAP\EWARM\Debug\Obj
+[2] = command line
+[3] = rt6M_tl.a
+
+  5 512 bytes of readonly  code memory
+      8 bytes of readonly  data memory
+    643 bytes of readwrite data memory
+
+Errors: none
+Warnings: none
